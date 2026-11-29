@@ -1,0 +1,10 @@
+{
+  "name": "LexiMotion",
+  "description": "Browser-based editorial IELTS Instagram Reels video generator for vocabulary and idioms.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
